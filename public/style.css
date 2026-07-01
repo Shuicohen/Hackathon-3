@@ -4,7 +4,34 @@
     --background-color: #f8fafc;
     --text-color: #1e293b;
     --accent-color: #3b82f6;
+    --whatsapp: #25D366;
+    --whatsapp-dark: #1EBE5D;
     --transition: all 0.3s ease;
+}
+
+/* Accessibility: visible keyboard focus on all interactive controls */
+a:focus-visible,
+button:focus-visible,
+.btn:focus-visible,
+.btn-whatsapp:focus-visible,
+.download-btn:focus-visible,
+.social-links a:focus-visible,
+.social-icon:focus-visible,
+.mobile-menu:focus-visible,
+.view-details-btn:focus-visible {
+    outline: 3px solid var(--accent-color);
+    outline-offset: 3px;
+    border-radius: 6px;
+}
+
+/* Respect users who prefer reduced motion */
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        animation-duration: 0.001ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.001ms !important;
+        scroll-behavior: auto !important;
+    }
 }
 
 * {
@@ -320,7 +347,8 @@ nav {
 /* Contact Page Styles */
 .contact-content {
     display: grid;
-    grid-template-columns: 1fr 1.5fr;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
     gap: 4rem;
     max-width: 1200px;
     margin: 0 auto;
@@ -376,95 +404,68 @@ nav {
     color: #64748b;
 }
 
-/* Contact Form */
-.contact-form {
+/* Contact CTA card (replaces the old contact form) */
+.contact-cta-card {
     background: white;
     padding: 3rem;
     border-radius: 20px;
     box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
-}
-
-.form-header {
     text-align: center;
-    margin-bottom: 2rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 1.25rem;
 }
 
-.form-header h2 {
+.contact-cta-card h2 {
     font-size: 2rem;
-    margin-bottom: 1rem;
     color: var(--text-color);
+    margin: 0;
 }
 
-.form-header p {
+.contact-cta-card p {
     color: #64748b;
+    margin: 0;
+    max-width: 34ch;
 }
 
-.input-group {
-    position: relative;
+.contact-cta-card .cta-subtext {
+    font-size: 0.9rem;
+    color: #94a3b8;
 }
 
-.input-group i {
-    position: absolute;
-    left: 1rem;
-    top: 50%;
-    transform: translateY(-50%);
-    color: #64748b;
-}
-
-.input-group input,
-.input-group textarea {
-    width: 100%;
-    padding: 1rem 1rem 1rem 3rem;
-    border: 2px solid #e2e8f0;
+/* WhatsApp button — extends the shared .btn system with WhatsApp green */
+.btn-whatsapp {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.6rem;
+    min-height: 52px;
+    padding: 0.9rem 1.8rem;
+    background-color: var(--whatsapp);
+    color: #fff;
+    border: none;
     border-radius: 8px;
-    font-family: inherit;
+    font-weight: 600;
+    font-size: 1.05rem;
+    text-decoration: none;
+    box-shadow: 0 6px 16px rgba(37, 211, 102, 0.30);
     transition: var(--transition);
 }
 
-.input-group textarea {
-    padding-top: 1rem;
-    height: 150px;
+.btn-whatsapp:hover {
+    background-color: var(--whatsapp-dark);
+    transform: translateY(-2px);
+    box-shadow: 0 10px 22px rgba(37, 211, 102, 0.40);
 }
 
-.input-group input:focus,
-.input-group textarea:focus {
-    outline: none;
-    border-color: var(--primary-color);
-    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+.btn-whatsapp:active {
+    transform: translateY(0);
 }
 
-/* Notification */
-.notification {
-    position: fixed;
-    bottom: 2rem;
-    right: 2rem;
-    padding: 1rem 2rem;
-    border-radius: 8px;
-    display: flex;
-    align-items: center;
-    gap: 1rem;
-    color: white;
-    animation: slideIn 0.3s ease-out;
-    z-index: 1000;
-}
-
-.notification.success {
-    background-color: #10b981;
-}
-
-.notification.error {
-    background-color: #ef4444;
-}
-
-@keyframes slideIn {
-    from {
-        transform: translateX(100%);
-        opacity: 0;
-    }
-    to {
-        transform: translateX(0);
-        opacity: 1;
-    }
+.btn-whatsapp .wa-icon {
+    flex: 0 0 auto;
 }
 
 /* Responsive Contact Page */
@@ -486,8 +487,12 @@ nav {
         text-align: center;
     }
 
-    .contact-form {
+    .contact-cta-card {
         padding: 2rem;
+    }
+
+    .btn-whatsapp {
+        width: 100%;
     }
 }
 
@@ -641,6 +646,10 @@ footer {
     font-size: 1.5rem;
     cursor: pointer;
     color: var(--text-color);
+    background: none;
+    border: 0;
+    padding: 0;
+    line-height: 1;
 }
 
 /* Tech Stack */
@@ -1151,4 +1160,93 @@ footer {
 
 main {
     flex: 1;
+}
+
+/* ===== Featured Work (flagship projects, top of Projects page) ===== */
+.featured-projects {
+    padding: 8rem 0 2rem;
+}
+
+.featured-card {
+    position: relative;
+}
+
+/* Gradient/icon header that replaces a screenshot for private work */
+.featured-header {
+    position: relative;
+    height: 150px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, var(--primary-color) 0%, var(--secondary-color) 100%);
+}
+
+.featured-header i {
+    font-size: 3rem;
+    color: rgba(255, 255, 255, 0.92);
+}
+
+.featured-badge {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    background: rgba(255, 255, 255, 0.18);
+    color: #fff;
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+    padding: 4px 10px;
+    border-radius: 20px;
+}
+
+.featured-tagline {
+    margin: 0 0 1rem;
+    color: #475569;
+    font-style: italic;
+    line-height: 1.5;
+}
+
+.featured-card .project-features h4 {
+    margin: 0 0 0.5rem;
+    font-weight: 600;
+    color: var(--text-color);
+}
+
+.featured-card .project-features ul {
+    margin: 0;
+    padding-left: 1.2rem;
+}
+
+.featured-card .project-features li {
+    margin-bottom: 0.4rem;
+    line-height: 1.5;
+    color: #64748b;
+}
+
+.featured-private-note {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-top: auto;
+    padding-top: 1rem;
+    color: #64748b;
+    font-size: 0.9rem;
+}
+
+.featured-private-note i {
+    color: var(--accent-color);
+}
+
+@media (max-width: 768px) {
+    .featured-projects {
+        padding: 6rem 0.5rem 1rem;
+    }
+
+    .featured-header {
+        height: 120px;
+    }
+
+    .featured-header i {
+        font-size: 2.4rem;
+    }
 }
