@@ -3,7 +3,22 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contact - Yehoshua's Portfolio</title>
+    <title>Contact · Shui Cohen — AI Automation Engineer</title>
+    <meta name="description" content="Get in touch with Shui Cohen, AI Automation Engineer — message me on WhatsApp, email, or connect on LinkedIn and GitHub.">
+    <link rel="canonical" href="https://portfolio-page-kdqi.onrender.com/contact.html">
+    <meta name="theme-color" content="#2563eb">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <!-- Open Graph / Twitter -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Contact · Shui Cohen — AI Automation Engineer">
+    <meta property="og:description" content="Message me on WhatsApp, email, or connect on LinkedIn and GitHub.">
+    <meta property="og:image" content="https://portfolio-page-kdqi.onrender.com/img.jpg">
+    <meta property="og:url" content="https://portfolio-page-kdqi.onrender.com/contact.html">
+    <meta name="twitter:card" content="summary_large_image">
+    <!-- Performance: preconnect before pulling fonts/icons -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
     <link rel="stylesheet" href="style.css">
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
@@ -11,40 +26,40 @@
 <body>
     <header>
         <nav>
-            <div class="logo">Shui's Portfolio</div>
-            <ul class="nav-links">
+            <div class="logo">Shui Cohen</div>
+            <ul class="nav-links" id="nav-links">
                 <li><a href="home.html">Home</a></li>
                 <li><a href="projects.html">Projects</a></li>
                 <li><a href="about.html">About</a></li>
-                <li><a href="contact.html" class="active">Contact</a></li>
+                <li><a href="contact.html" class="active" aria-current="page">Contact</a></li>
                 <li>
-                    <a href="Shui Cohen CV.docx" class="download-btn" download="Shui Cohen CV.docx" title="Download CV">
-                        <i class="fas fa-download"></i> CV
+                    <a href="Yehoshua_Cohen_Resume.pdf" class="download-btn" download aria-label="Download my resume (PDF)">
+                        <i class="fas fa-download" aria-hidden="true"></i> CV
                     </a>
                 </li>
             </ul>
-            <div class="mobile-menu">
-                <i class="fas fa-bars"></i>
-            </div>
+            <button class="mobile-menu" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="nav-links">
+                <i class="fas fa-bars" aria-hidden="true"></i>
+            </button>
         </nav>
     </header>
 
     <section class="contact container">
         <div class="contact-content">
             <div class="contact-info">
-                <h2>Let's Connect</h2>
-                <p>I'm always open to discussing new projects, creative ideas, or opportunities to be part of your visions.</p>
-                
+                <h1>Let's Connect</h1>
+                <p>I'm always open to discussing new projects, creative ideas, or opportunities to be part of your vision.</p>
+
                 <div class="contact-methods">
                     <div class="contact-method">
-                        <i class="fas fa-envelope"></i>
+                        <i class="fas fa-envelope" aria-hidden="true"></i>
                         <div class="method-details">
                             <h3>Email</h3>
-                            <p>shui.cohen123@gmail.com</p>
+                            <p><a href="mailto:shui.cohen123@gmail.com">shui.cohen123@gmail.com</a></p>
                         </div>
                     </div>
                     <div class="contact-method">
-                        <i class="fas fa-map-marker-alt"></i>
+                        <i class="fas fa-map-marker-alt" aria-hidden="true"></i>
                         <div class="method-details">
                             <h3>Location</h3>
                             <p>Israel</p>
@@ -53,60 +68,40 @@
                 </div>
 
                 <div class="social-links">
-                    <a href="https://github.com/Shuicohen" target="_blank" class="social-icon">
-                        <i class="fab fa-github"></i>
+                    <a href="https://github.com/Shuicohen" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="GitHub profile">
+                        <i class="fab fa-github" aria-hidden="true"></i>
                     </a>
-                    <a href="https://www.linkedin.com/in/yehoshua-shui-cohen-400018239" target="_blank" class="social-icon">
-                        <i class="fab fa-linkedin"></i>
+                    <a href="https://www.linkedin.com/in/yehoshua-shui-cohen-400018239" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="LinkedIn profile">
+                        <i class="fab fa-linkedin" aria-hidden="true"></i>
                     </a>
                 </div>
             </div>
 
-            <form id="contact" class="contact-form">
-                <div class="form-header">
-                    <h2>Send Message</h2>
-                    <p>Fill out the form below, and I'll get back to you soon!</p>
-                </div>
-
-                <div class="form-group">
-                    <label for="name">Your Name</label>
-                    <div class="input-group">
-                        <i class="fas fa-user"></i>
-                        <input type="text" id="name" required placeholder="John Doe">
-                    </div>
-                </div>
-
-                <div class="form-group">
-                    <label for="email">Your Email</label>
-                    <div class="input-group">
-                        <i class="fas fa-envelope"></i>
-                        <input type="email" id="email" required placeholder="john@example.com">
-                    </div>
-                </div>
-
-                <div class="form-group">
-                    <label for="message">Your Message</label>
-                    <div class="input-group">
-                        <i class="fas fa-comment-alt"></i>
-                        <textarea id="message" required placeholder="How can I help you?"></textarea>
-                    </div>
-                </div>
-
-                <button type="submit" class="btn btn-primary">
-                    <i class="fas fa-paper-plane"></i> Send Message
-                </button>
-            </form>
+            <div class="contact-cta-card">
+                <h2>Message me directly</h2>
+                <p>The fastest way to reach me is WhatsApp. Tap below and say hi — I'll get right back to you.</p>
+                <a class="btn-whatsapp"
+                   href="https://wa.me/972533515287?text=Hi%20Shui%2C%20I%20saw%20your%20portfolio%20and%20wanted%20to%20connect"
+                   target="_blank" rel="noopener noreferrer"
+                   aria-label="Message me on WhatsApp (opens in a new tab)">
+                    <svg class="wa-icon" width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false">
+                        <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51l-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.002-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
+                    </svg>
+                    <span>Message me on WhatsApp</span>
+                </a>
+                <p class="cta-subtext">Prefer email? <a href="mailto:shui.cohen123@gmail.com">shui.cohen123@gmail.com</a></p>
+            </div>
         </div>
     </section>
 
     <footer>
         <div class="footer-content">
             <div class="social-links">
-                <a href="https://github.com/Shuicohen" target="_blank">
-                    <i class="fab fa-github"></i>
+                <a href="https://github.com/Shuicohen" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile">
+                    <i class="fab fa-github" aria-hidden="true"></i>
                 </a>
-                <a href="https://www.linkedin.com/in/yehoshua-shui-cohen-400018239" target="_blank">
-                    <i class="fab fa-linkedin"></i>
+                <a href="https://www.linkedin.com/in/yehoshua-shui-cohen-400018239" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile">
+                    <i class="fab fa-linkedin" aria-hidden="true"></i>
                 </a>
             </div>
             <p>&copy; 2025 Shui Cohen. All rights reserved.</p>
@@ -114,77 +109,12 @@
     </footer>
 
     <script>
-        // Mobile menu toggle
-        document.querySelector('.mobile-menu').addEventListener('click', function() {
-            document.querySelector('.nav-links').classList.toggle('show');
-        });
-
-        // Form submission
-        document.getElementById('contact').addEventListener('submit', function (e) {
-            e.preventDefault();
-    
-            const name = document.getElementById('name').value;
-            const email = document.getElementById('email').value;
-            const message = document.getElementById('message').value;
-    
-            // Show loading state
-            const submitButton = this.querySelector('button[type="submit"]');
-            const originalText = submitButton.innerHTML;
-            submitButton.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Sending...';
-            submitButton.disabled = true;
-    
-            fetch('http://localhost:3000/contact', {
-                method: 'POST',
-                headers: {
-                    'Content-Type': 'application/json',
-                },
-                body: JSON.stringify({ name, email, message })
-            })
-            .then(response => {
-                if (!response.ok) {
-                    throw new Error('Network response was not OK');
-                }
-                return response.text();
-            })
-            .then(data => {
-                // Show success message
-                showNotification('Message sent successfully!', 'success');
-                document.getElementById('contact').reset();
-            })
-            .catch(error => {
-                // Show error message
-                showNotification('There was a problem sending your message. Please try again.', 'error');
-            })
-            .finally(() => {
-                // Reset button state
-                submitButton.innerHTML = originalText;
-                submitButton.disabled = false;
-            });
-        });
-
-        // Notification function
-        function showNotification(message, type) {
-            const notification = document.createElement('div');
-            notification.className = `notification ${type}`;
-            notification.innerHTML = `
-                <i class="fas fa-${type === 'success' ? 'check-circle' : 'exclamation-circle'}"></i>
-                ${message}
-            `;
-            document.body.appendChild(notification);
-
-            // Remove notification after 3 seconds
-            setTimeout(() => {
-                notification.remove();
-            }, 3000);
-        }
-
-        // Add active class to current navigation item
-        const currentLocation = location.href;
-        const menuItems = document.querySelectorAll('.nav-links a');
-        menuItems.forEach(item => {
-            if(item.href === currentLocation) {
-                item.classList.add('active');
-            }
+        // Mobile menu toggle (accessible: reflects state in aria-expanded)
+        const menuBtn = document.querySelector('.mobile-menu');
+        menuBtn.addEventListener('click', function () {
+            const links = document.querySelector('.nav-links');
+            const open = links.classList.toggle('show');
+            menuBtn.setAttribute('aria-expanded', String(open));
         });
     </script>
 </body>

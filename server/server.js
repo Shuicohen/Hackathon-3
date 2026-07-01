@@ -1,6 +1,5 @@
 const express = require('express');
-const bodyParser = require('body-parser');
-const cors = require('cors'); 
+const cors = require('cors');
 const path = require('path');
 const fs = require('fs');
 const dotenv = require('dotenv');
@@ -10,7 +9,6 @@ const app = express();
 
 // Enable CORS for all routes
 app.use(cors());
-app.use(bodyParser.json());
 app.use(express.static('public'));
 
 // Redirect root to home.html
@@ -30,16 +28,9 @@ app.get('/api/projects', (req, res) => {
     }
 });
 
-// Handle contact form submissions
-app.post('/contact', (req, res) => {
-    const { name, email, message } = req.body;
-
-    if (!name || !email || !message) {
-        return res.status(400).send('Missing form data');
-    }
-
-    res.status(200).send('Message received!');
-});
+// NOTE: The contact form was replaced by a WhatsApp CTA on contact.html.
+// The old `app.post('/contact', ...)` handler (and body-parser) were removed
+// because nothing submits to it anymore.
 
 const PORT = process.env.PORT || 3000;
 app.listen(PORT, () => {
