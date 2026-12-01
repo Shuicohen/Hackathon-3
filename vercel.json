@@ -1,0 +1,7 @@
+{
+  "outputDirectory": "public",
+  "rewrites": [
+    { "source": "/", "destination": "/home.html" },
+    { "source": "/api/projects", "destination": "/api/projects" }
+  ]
+}

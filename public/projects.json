@@ -1,0 +1,51 @@
+[
+  {
+    "id": 1,
+    "name": "REST Countries API",
+    "description": "REST Countries API is a full-stack app to browse, search, and filter country details with a modern UI and dark mode support.",
+    "github": "https://github.com/Shuicohen/REST-country-API",
+    "live": "https://rest-country-api-seven-blue.vercel.app/"
+  },
+  {
+    "id": 5,
+    "name": "AI Travel Planner",
+    "description": "The AI Travel Planner is a full-stack app offering AI-driven travel recommendations. Users can search destinations, view suggestions, and save trips with a responsive React frontend and a secure Node.js/Express backend.",
+    "github": "https://github.com/Shuicohen/final-project",
+    "live": "https://ai-travel-planner-self-alpha.vercel.app/"
+  },
+  {
+    "id": 6,
+    "name": "Sweet Tooth",
+    "description": "I developed Sweet Tooth, a responsive e-commerce web app with React, Node.js, and PostgreSQL, featuring user authentication, admin dashboard, and real-time cart functionality.",
+    "github": "https://github.com/Shuicohen/sweet-tooth",
+    "live": "https://sweet-tooth-tau.vercel.app"
+  },
+  {
+    "id": 7,
+    "name": "Planet Fact Site",
+    "description": "This is a responsive Planets Fact Site built with React and Node.js. It provides detailed planet information through interactive tabs and dynamic navigation. The app fetches data from an API and features a visually appealing, mobile-friendly design.",
+    "github": "https://github.com/Shuicohen/planet-fact-site",
+    "live": "https://planet-fact-site-lake.vercel.app"
+  },
+  {
+    "id": 8,
+    "name": "IP Address Tracker",
+    "description": "The IP Address Tracker is a web app that lets users search for IP addresses or domains to view location, timezone, and ISP details on an interactive map. Built with React, Node.js, and Leaflet.js, it provides a responsive and user-friendly experience.",
+    "github": "https://github.com/Shuicohen/IP-Address-Tracker",
+    "live": "https://shui-ip-address-tracker.vercel.app"
+  },
+  {
+    "id": 9,
+    "name": "Multi-Step Form Site",
+    "description": "A Multi-Step Form Application built with React, Express, and PostgreSQL, featuring dynamic steps, responsive design, and seamless data saving to localStorage and a database. Ideal for onboarding or subscription workflows.",
+    "github": "https://github.com/Shuicohen/multi-step-form",
+    "live": "https://multi-step-form-three-theta.vercel.app"
+  },
+  {
+    "id": 10,
+    "name": "Handy Hemi",
+    "description": "A frontend handyman services platform built with React, TypeScript. Features include a responsive landing page, Google Reviews integration, and multi-language support (English/Hebrew).",
+    "github": "https://github.com/Shuicohen/handy-hemi",
+    "live": "https://handy-hemi.vercel.app/"
+  }
+]
